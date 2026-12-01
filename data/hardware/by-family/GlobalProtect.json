@@ -1,0 +1,22 @@
+{
+ "family": "GlobalProtect",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "GlobalProtect",
+   "item": "GP-100",
+   "models": [
+    "GP-100"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2016-04-30",
+   "end_of_life": "2021-04-30",
+   "last_supported_os": "GlobalProtect Mobile Security Manager 6.2",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}

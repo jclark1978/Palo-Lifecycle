@@ -1,0 +1,108 @@
+{
+ "family": "Prisma SD-WAN ION",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 1000",
+   "models": [
+    "ION 1000"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-02-01",
+   "end_of_life": "2029-02-01",
+   "last_supported_os": "Prisma SD-WAN ION 6.5",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "ION 1200",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+   "models": [
+    "ION 1200-C-NA",
+    "ION 1200-C-ROW",
+    "ION 1200-C5G-EXP",
+    "ION 1200-S-C-NA",
+    "ION 1200-S-C-ROW"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2026-09-01",
+   "end_of_life": "2031-08-31",
+   "last_supported_os": "6.8.x",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "ION 1200-C5G-WW (for ION 1200 products), ION 1200-S-C5G-WW (for ION 1200-S products)",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 2000",
+   "models": [
+    "ION 2000"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-02-01",
+   "end_of_life": "2029-02-01",
+   "last_supported_os": "Prisma SD-WAN ION 6.5",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "ION 1200-S",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 3000",
+   "models": [
+    "ION 3000"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-03-15",
+   "end_of_life": "2029-08-01",
+   "last_supported_os": "Prisma SD-WAN ION 6.5",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "ION 3200",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 7000",
+   "models": [
+    "ION 7000"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2022-02-01",
+   "end_of_life": "2027-02-01",
+   "last_supported_os": "6.3",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [
+    "** For ION 7000 deployments, 5.6 is the last recommended release, 6.1 and 6.3 are the last supported releases. 6.4 and 6.5 are not recommended due to technical limitations. See product documentation at ION 7000 Hardware Reference ."
+   ],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Prisma SD-WAN ION",
+   "item": "ION 9000",
+   "models": [
+    "ION 9000"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-06-15",
+   "end_of_life": "2029-08-01",
+   "last_supported_os": null,
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "ION 9200",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}

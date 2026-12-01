@@ -1,0 +1,27 @@
+{
+ "product": "BrightCloud",
+ "section": "BRIGHTCLOUD Subscription",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary",
+ "milestones": {
+  "release": "Release Date",
+  "end_of_life": "End-of-Life Date"
+ },
+ "notes": [],
+ "records": [
+  {
+   "section": "BRIGHTCLOUD Subscription",
+   "product": "BrightCloud",
+   "version": null,
+   "qualifier": null,
+   "release": "2009-01-05",
+   "end_of_engineering": null,
+   "end_of_standard_support": null,
+   "end_of_extended_support": null,
+   "end_of_hotfixes": null,
+   "end_of_support": null,
+   "end_of_life": "2021-07-31",
+   "status_text": null,
+   "notes": []
+  }
+ ]
+}

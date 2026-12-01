@@ -1,0 +1,57 @@
+{
+ "family": "Panorama M-Series",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "Panorama M-Series",
+   "item": "M-100",
+   "models": [
+    "M-100"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2018-10-31",
+   "end_of_life": "2023-10-31",
+   "last_supported_os": "(16GB) PAN-OS 8.1; (32GB) PAN-OS 9.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "M-300",
+   "notes": [
+    "* Any M-100 appliances that have been upgraded to 32 GB memory (from the default 16 GB memory) will support software releases up to PAN-OS 9.1"
+   ],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Panorama M-Series",
+   "item": "M-200 and M-600",
+   "models": [
+    "M-200",
+    "M-600"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-02-15",
+   "end_of_life": "2029-02-15",
+   "last_supported_os": "PAN-OS 11.2",
+   "lso_standard_support_end": "2027-05-02",
+   "lso_extended_support_end": "2029-02-15",
+   "replacement": "M-300 and M-700",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Panorama M-Series",
+   "item": "M-500",
+   "models": [
+    "M-500"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2020-02-29",
+   "end_of_life": "2025-02-28",
+   "last_supported_os": "PAN-OS 10.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "M-300, M-700",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "how_to_use": "Pick the dataset, read its index.json, then read only the file it points to. hardware = appliances, chassis cards, drives, optics and fixed-license VM-Series models (End-of-Sale Date, End-of-Life Date, Last Supported OS). software = PAN-OS & Panorama, plugins, GlobalProtect, Cortex XDR agent, XSOAR, Prisma SD-WAN, Prisma Browser and others, by version (Release Date, End-of-Life or Standard/Extended Support). data_updated is the date the data last changed. Paths are relative to https://raw.githubusercontent.com/jclark1978/Palo-Lifecycle/main/data/",
+ "data_updated": "2026-11-30",
+ "datasets": {
+  "hardware": {
+   "index": "hardware/index.json",
+   "record_count": 39,
+   "data_updated": "2026-11-30",
+   "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates"
+  },
+  "software": {
+   "index": "software/index.json",
+   "record_count": 374,
+   "data_updated": "2026-11-30",
+   "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary"
+  }
+ }
+}

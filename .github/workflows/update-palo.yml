@@ -1,0 +1,51 @@
+name: Update Palo Alto lifecycle data
+
+on:
+  schedule:
+    # Every Monday 10:23 UTC (5:23 AM Eastern standard time, 6:23 AM daylight time)
+    - cron: "23 10 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-palo
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and parse pages
+        run: python scripts/parse_palo.py --changes "$RUNNER_TEMP/changes.md"
+
+      - name: Commit if data changed
+        run: |
+          {
+            echo "## Palo Alto lifecycle update"
+            echo
+            cat "$RUNNER_TEMP/changes.md"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "No changes on Palo Alto's pages this week." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          {
+            echo "Update Palo Alto lifecycle data ($(date -u +%Y-%m-%d))"
+            echo
+            head -c 60000 "$RUNNER_TEMP/changes.md"
+          } > "$RUNNER_TEMP/msg.txt"
+          git commit -F "$RUNNER_TEMP/msg.txt"
+          git push

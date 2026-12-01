@@ -1,0 +1,104 @@
+{
+ "family": "LightCyber",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Detector",
+   "models": [
+    "D-1000",
+    "D-300",
+    "D-500"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Detector Virtual Appliance",
+   "models": [
+    "D-150V"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "End-of-Life Summary"
+  },
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Master",
+   "models": [
+    "M-100"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Master Virtual Appliance",
+   "models": [
+    "M-100V"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "End-of-Life Summary"
+  },
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Probe",
+   "models": [
+    "P-50T"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "LightCyber",
+   "item": "LightCyber Magna Probe Virtual Appliance",
+   "models": [
+    "P-50TV"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2017-12-31",
+   "end_of_life": "2020-12-31",
+   "last_supported_os": "Magna 3.9",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "End-of-Life Summary"
+  }
+ ]
+}

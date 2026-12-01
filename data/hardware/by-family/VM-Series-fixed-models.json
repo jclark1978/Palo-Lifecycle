@@ -1,0 +1,28 @@
+{
+ "family": "VM-Series (fixed models)",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "VM-Series (fixed models)",
+   "item": "VM-Series Models",
+   "models": [
+    "VM-100",
+    "VM-1000-HV",
+    "VM-200",
+    "VM-300",
+    "VM-50",
+    "VM-500",
+    "VM-700"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2021-07-31",
+   "end_of_life": "2024-07-31",
+   "last_supported_os": null,
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": null,
+   "notes": [],
+   "source_page": "End-of-Life Summary"
+  }
+ ]
+}

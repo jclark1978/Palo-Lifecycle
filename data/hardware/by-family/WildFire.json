@@ -1,0 +1,22 @@
+{
+ "family": "WildFire",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "WildFire",
+   "item": "WF-500",
+   "models": [
+    "WF-500"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2023-12-31",
+   "end_of_life": "2028-12-31",
+   "last_supported_os": "PAN-OS 11.2",
+   "lso_standard_support_end": "2027-05-02",
+   "lso_extended_support_end": "2028-12-31",
+   "replacement": "WF-500-B",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "family": "PA-Series",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "PA-Series",
+   "item": "K2-Series",
+   "models": [
+    "K2-Series",
+    "PA-5280-K2",
+    "PA-7050-K2",
+    "PA-7080-K2"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2021-02-28",
+   "end_of_life": "2026-02-28",
+   "last_supported_os": "PAN-OS 10.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-5445, PA-7500",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-200",
+   "models": [
+    "PA-200"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2018-10-31",
+   "end_of_life": "2023-10-31",
+   "last_supported_os": "PAN-OS 8.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-400 Series, PA-500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-2000 Series",
+   "models": [
+    "PA-2000",
+    "PA-2020",
+    "PA-2050"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2015-04-30",
+   "end_of_life": "2020-04-30",
+   "last_supported_os": "PAN-OS 7.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-1400 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-220",
+   "models": [
+    "PA-220"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2023-01-31",
+   "end_of_life": "2028-01-31",
+   "last_supported_os": "PAN-OS 10.2",
+   "lso_standard_support_end": "2025-08-27",
+   "lso_extended_support_end": "2028-01-31",
+   "replacement": "PA-400 Series, PA-500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-220R",
+   "models": [
+    "PA-220R"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2025-01-31",
+   "end_of_life": "2030-01-31",
+   "last_supported_os": "PAN-OS 10.2",
+   "lso_standard_support_end": "2025-08-27",
+   "lso_extended_support_end": "2030-01-31",
+   "replacement": "PA-400R Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-3000 Series",
+   "models": [
+    "PA-3000",
+    "PA-3020",
+    "PA-3050",
+    "PA-3060"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2019-10-31",
+   "end_of_life": "2024-10-31",
+   "last_supported_os": "PAN-OS 9.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-3400 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-3200 Series",
+   "models": [
+    "PA-3200",
+    "PA-3220",
+    "PA-3220-ZTP",
+    "PA-3250",
+    "PA-3250-ZTP",
+    "PA-3260",
+    "PA-3260-ZTP"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2023-08-31",
+   "end_of_life": "2028-08-31",
+   "last_supported_os": "PAN-OS 11.1",
+   "lso_standard_support_end": "2027-05-03",
+   "lso_extended_support_end": "2028-08-31",
+   "replacement": "PA-3400 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-4000 Series",
+   "models": [
+    "PA-4000",
+    "PA-4020",
+    "PA-4050",
+    "PA-4060"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2014-04-30",
+   "end_of_life": "2019-04-30",
+   "last_supported_os": "PAN-OS 7.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-1400 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-500",
+   "models": [
+    "PA-500"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2018-10-31",
+   "end_of_life": "2023-10-31",
+   "last_supported_os": "PAN-OS 8.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-400 Series, PA-500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-5000 Series",
+   "models": [
+    "PA-5000",
+    "PA-5020",
+    "PA-5050",
+    "PA-5060"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2019-01-31",
+   "end_of_life": "2024-01-31",
+   "last_supported_os": "PAN-OS 8.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-5400 Series, PA-5500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-5200 Series",
+   "models": [
+    "PA-5200",
+    "PA-5220",
+    "PA-5250",
+    "PA-5260",
+    "PA-5280"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2023-08-31",
+   "end_of_life": "2028-08-31",
+   "last_supported_os": "PAN-OS 11.2",
+   "lso_standard_support_end": "2027-05-02",
+   "lso_extended_support_end": "2028-08-31",
+   "replacement": "PA-5400 Series, PA-5500 Series",
+   "notes": [
+    "Note: PANOS 11.1 will also receive extended support on PA-5200 until August 31, 2028"
+   ],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-5450 Series",
+   "models": [
+    "PA-5400-DPC-A",
+    "PA-5400-MPC-A",
+    "PA-5400-NC-A",
+    "PA-5450",
+    "PA-5450-AC-SYS",
+    "PA-5450-DC-SYS"
+   ],
+   "part_numbers": [
+    "PAN-E1.S-4TB",
+    "PAN-PA-5400-DPC-A",
+    "PAN-PA-5400-MPC-A",
+    "PAN-PA-5400-NC-A",
+    "PAN-PA-5450-AC-SYS",
+    "PAN-PA-5450-DC-SYS",
+    "PAN-PWR-2200W-AC",
+    "PAN-PWR-2200W-DC"
+   ],
+   "end_of_sale": "2026-11-22",
+   "end_of_life": "2031-11-21",
+   "last_supported_os": "PAN-OS 12.2",
+   "lso_standard_support_end": "2029-07-30",
+   "lso_extended_support_end": "2031-11-21",
+   "replacement": "PA-5500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-7000 Series",
+   "models": [
+    "PA-7000",
+    "PA-7000-100G-NPC-A",
+    "PA-7000-DPC-A",
+    "PA-7000-LFC-A",
+    "PA-7000-LFC-A-SYS-UPG",
+    "PA-7050-AC-SYS",
+    "PA-7050-DC-SYS",
+    "PA-7050-SMC-B",
+    "PA-7050-SMC-B-SYS-UPG",
+    "PA-7080-AC-SYS",
+    "PA-7080-DC-SYS",
+    "PA-7080-SMC-B",
+    "PA-7080-SMC-B-SYS-UPG"
+   ],
+   "part_numbers": [
+    "PAN-PA-7000-100G-NPC-A",
+    "PAN-PA-7000-DPC-A",
+    "PAN-PA-7000-LFC-A",
+    "PAN-PA-7000-LFC-A-SYS-UPG",
+    "PAN-PA-7050-AC-SYS",
+    "PAN-PA-7050-DC-SYS",
+    "PAN-PA-7050-SMC-B",
+    "PAN-PA-7050-SMC-B-SYS-UPG",
+    "PAN-PA-7080-AC-SYS",
+    "PAN-PA-7080-DC-SYS",
+    "PAN-PA-7080-SMC-B",
+    "PAN-PA-7080-SMC-B-SYS-UPG"
+   ],
+   "end_of_sale": "2025-12-31",
+   "end_of_life": "2030-12-31",
+   "last_supported_os": "PAN-OS 11.2",
+   "lso_standard_support_end": "2027-05-02",
+   "lso_extended_support_end": "2030-12-31",
+   "replacement": "PA-7500, PA-5500",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-7000-20G-NPC PA-7000-20GQ-NPC",
+   "models": [
+    "PA-7000-20G-NPC",
+    "PA-7000-20GQ-NPC"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2019-01-31",
+   "end_of_life": "2024-01-31",
+   "last_supported_os": "PAN-OS 10.0",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-7000-100G-NPC-A, PA-7000-DPC-A",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-7000-20GXM-NPC, PA-7000-20GQXM-NPC",
+   "models": [
+    "PA-7000-20GQXM-NPC",
+    "PA-7000-20GXM-NPC"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2021-05-08",
+   "end_of_life": "2026-05-08",
+   "last_supported_os": "PAN-OS 10.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-7000-100G-NPC-A, PA-7000-DPC-A",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-7050-SMC, PA-7080-SMC, PA-7000-LPC",
+   "models": [
+    "PA-7000-LPC",
+    "PA-7050-SMC",
+    "PA-7080-SMC"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2021-02-28",
+   "end_of_life": "2026-02-28",
+   "last_supported_os": "PAN-OS 10.1",
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PA-7050-SMC-B, PA-7080-SMC-B, PA-7000-LFC",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PA-800 Series",
+   "models": [
+    "PA-800",
+    "PA-820",
+    "PA-820-ZTP",
+    "PA-850",
+    "PA-850-ZTP"
+   ],
+   "part_numbers": [],
+   "end_of_sale": "2024-08-31",
+   "end_of_life": "2029-08-31",
+   "last_supported_os": "PAN-OS 11.1",
+   "lso_standard_support_end": "2027-05-03",
+   "lso_extended_support_end": "2029-08-31",
+   "replacement": "PA-1400 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PAN-PA-410, PAN-PA-415",
+   "models": [
+    "PA-410",
+    "PA-415"
+   ],
+   "part_numbers": [
+    "PAN-PA-410",
+    "PAN-PA-415"
+   ],
+   "end_of_sale": "2027-03-22",
+   "end_of_life": "2032-03-21",
+   "last_supported_os": "PAN-OS 12.1",
+   "lso_standard_support_end": "2028-08-28",
+   "lso_extended_support_end": "2032-03-21",
+   "replacement": "PA-500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "PA-Series",
+   "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+   "models": [
+    "PA-440",
+    "PA-445",
+    "PA-450",
+    "PA-455",
+    "PA-460"
+   ],
+   "part_numbers": [
+    "PAN-PA-440",
+    "PAN-PA-445",
+    "PAN-PA-450",
+    "PAN-PA-455",
+    "PAN-PA-460"
+   ],
+   "end_of_sale": "2027-03-22",
+   "end_of_life": "2032-03-21",
+   "last_supported_os": "PAN-OS 12.2",
+   "lso_standard_support_end": "2029-07-30",
+   "lso_extended_support_end": "2032-03-21",
+   "replacement": "PA-500 Series",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}

@@ -1,0 +1,1003 @@
+{
+ "how_to_use": "Look the model or part number up in 'lookup' (PA-3220, PAN-PA-440, M-200, ION 3000): it gives the family, the item as Palo Alto lists it, and the one file to read. Several entries for one name (M-100 is both a Panorama appliance and a LightCyber appliance) means ask which one. 'filed_elsewhere' lists names filed under a family their prefix doesn't suggest (power supplies and drives inside a PA-Series row). Palo Alto groups models in one row ('PA-3200 Series (PA-3220, PA-3250, PA-3260)'); every model in the row shares its dates. last_supported_os is the final PAN-OS (or ION, GlobalProtect MSM, Magna) release for the hardware; it stays supported until the hardware End-of-Life date. If not found, search hardware/all.csv. Paths are relative to https://raw.githubusercontent.com/jclark1978/Palo-Lifecycle/main/data/",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "data_updated": "2026-11-30",
+ "record_count": 39,
+ "milestones": {
+  "end_of_sale": "End-of-Sale Date",
+  "end_of_life": "End-of-Life Date",
+  "lso_standard_support_end": "Last Supported OS: Standard Support end",
+  "lso_extended_support_end": "Last Supported OS: Extended Support end"
+ },
+ "notes": [
+  "^ The \"Last Supported OS\" noted in this column is supported until the hardware's End-of-Life date. For details on the support terms (Standard or Extended), please refer to the PAN-OS and Panorama table on the End-of-Life Summary page. Example 1 : The PA-220 receives Extended Support for PAN-OS 10.2 until January 31, 2028. Example 2 : The PA-3200 Series receives Standard Support for PAN-OS 11.1 until May 3, 2027, then enters Extended Support until August 31, 2028. Please reference our End-of-Sale Announcement page for additional information. For a detailed table of PAN-OS releases supported for each of the Palo Alto Networks Next-Generation Firewall hardware, VM-Series, and CN-Series models, please reference our Compatibility Matrix Page"
+ ],
+ "families": {
+  "Accessories": {
+   "count": 2,
+   "files": {
+    "all": "hardware/by-family/Accessories.json"
+   }
+  },
+  "GlobalProtect": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-family/GlobalProtect.json"
+   }
+  },
+  "LightCyber": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-family/LightCyber.json"
+   }
+  },
+  "PA-Series": {
+   "count": 19,
+   "files": {
+    "all": "hardware/by-family/PA-Series.json"
+   }
+  },
+  "Panorama M-Series": {
+   "count": 3,
+   "files": {
+    "all": "hardware/by-family/Panorama-M-Series.json"
+   }
+  },
+  "Prisma SD-WAN ION": {
+   "count": 6,
+   "files": {
+    "all": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  },
+  "VM-Series (fixed models)": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  },
+  "WildFire": {
+   "count": 1,
+   "files": {
+    "all": "hardware/by-family/WildFire.json"
+   }
+  }
+ },
+ "filed_elsewhere": {
+  "M-100": "hardware/by-family/LightCyber.json",
+  "M-100V": "hardware/by-family/LightCyber.json",
+  "PAN-E1.S-4TB": "hardware/by-family/PA-Series.json",
+  "PAN-PWR-2200W-AC": "hardware/by-family/PA-Series.json",
+  "PAN-PWR-2200W-DC": "hardware/by-family/PA-Series.json"
+ },
+ "lookup": {
+  "D-1000": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Detector",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "D-150V": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Detector Virtual Appliance",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "D-300": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Detector",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "D-500": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Detector",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "GP-100": [
+   {
+    "family": "GlobalProtect",
+    "item": "GP-100",
+    "file": "hardware/by-family/GlobalProtect.json"
+   }
+  ],
+  "ION 1000": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1000",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 1200-C-NA": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 1200-C-ROW": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 1200-C5G-EXP": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 1200-S-C-NA": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 1200-S-C-ROW": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 1200-C-ROW, ION 1200-C-NA, ION 1200-S-C-ROW, ION 1200-S-C-NA, ION 1200-C5G-EXP",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 2000": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 2000",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 3000": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 3000",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 7000": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 7000",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "ION 9000": [
+   {
+    "family": "Prisma SD-WAN ION",
+    "item": "ION 9000",
+    "file": "hardware/by-family/Prisma-SD-WAN-ION.json"
+   }
+  ],
+  "K2-Series": [
+   {
+    "family": "PA-Series",
+    "item": "K2-Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "M-100": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Master",
+    "file": "hardware/by-family/LightCyber.json"
+   },
+   {
+    "family": "Panorama M-Series",
+    "item": "M-100",
+    "file": "hardware/by-family/Panorama-M-Series.json"
+   }
+  ],
+  "M-100V": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Master Virtual Appliance",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "M-200": [
+   {
+    "family": "Panorama M-Series",
+    "item": "M-200 and M-600",
+    "file": "hardware/by-family/Panorama-M-Series.json"
+   }
+  ],
+  "M-500": [
+   {
+    "family": "Panorama M-Series",
+    "item": "M-500",
+    "file": "hardware/by-family/Panorama-M-Series.json"
+   }
+  ],
+  "M-600": [
+   {
+    "family": "Panorama M-Series",
+    "item": "M-200 and M-600",
+    "file": "hardware/by-family/Panorama-M-Series.json"
+   }
+  ],
+  "P-50T": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Probe",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "P-50TV": [
+   {
+    "family": "LightCyber",
+    "item": "LightCyber Magna Probe Virtual Appliance",
+    "file": "hardware/by-family/LightCyber.json"
+   }
+  ],
+  "PA-200": [
+   {
+    "family": "PA-Series",
+    "item": "PA-200",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-2000": [
+   {
+    "family": "PA-Series",
+    "item": "PA-2000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-2020": [
+   {
+    "family": "PA-Series",
+    "item": "PA-2000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-2050": [
+   {
+    "family": "PA-Series",
+    "item": "PA-2000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-220": [
+   {
+    "family": "PA-Series",
+    "item": "PA-220",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-220R": [
+   {
+    "family": "PA-Series",
+    "item": "PA-220R",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3000": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3020": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3050": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3060": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3200": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3220": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3220-ZTP": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3250": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3250-ZTP": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3260": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-3260-ZTP": [
+   {
+    "family": "PA-Series",
+    "item": "PA-3200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-4000": [
+   {
+    "family": "PA-Series",
+    "item": "PA-4000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-4020": [
+   {
+    "family": "PA-Series",
+    "item": "PA-4000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-4050": [
+   {
+    "family": "PA-Series",
+    "item": "PA-4000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-4060": [
+   {
+    "family": "PA-Series",
+    "item": "PA-4000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-410": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-410, PAN-PA-415",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-415": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-410, PAN-PA-415",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-440": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-445": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-450": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-455": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-460": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-500": [
+   {
+    "family": "PA-Series",
+    "item": "PA-500",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5000": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5020": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5050": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5060": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5200": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5220": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5250": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5260": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5280": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5200 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5280-K2": [
+   {
+    "family": "PA-Series",
+    "item": "K2-Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5400-DPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5400-MPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5400-NC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5450": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5450-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-5450-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-100G-NPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-20G-NPC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000-20G-NPC PA-7000-20GQ-NPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-20GQ-NPC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000-20G-NPC PA-7000-20GQ-NPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-20GQXM-NPC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000-20GXM-NPC, PA-7000-20GQXM-NPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-20GXM-NPC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000-20GXM-NPC, PA-7000-20GQXM-NPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-DPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-LFC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-LFC-A-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7000-LPC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7050-SMC, PA-7080-SMC, PA-7000-LPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-K2": [
+   {
+    "family": "PA-Series",
+    "item": "K2-Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-SMC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7050-SMC, PA-7080-SMC, PA-7000-LPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-SMC-B": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7050-SMC-B-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-K2": [
+   {
+    "family": "PA-Series",
+    "item": "K2-Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-SMC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7050-SMC, PA-7080-SMC, PA-7000-LPC",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-SMC-B": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-7080-SMC-B-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-800": [
+   {
+    "family": "PA-Series",
+    "item": "PA-800 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-820": [
+   {
+    "family": "PA-Series",
+    "item": "PA-800 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-820-ZTP": [
+   {
+    "family": "PA-Series",
+    "item": "PA-800 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-850": [
+   {
+    "family": "PA-Series",
+    "item": "PA-800 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PA-850-ZTP": [
+   {
+    "family": "PA-Series",
+    "item": "PA-800 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-2.5IN-HDD-2TB-PAIR": [
+   {
+    "family": "Accessories",
+    "item": "PAN-2.5IN-HDD-2TB-PAIR",
+    "file": "hardware/by-family/Accessories.json"
+   }
+  ],
+  "PAN-E1.S-4TB": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-410": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-410, PAN-PA-415",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-415": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-410, PAN-PA-415",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-440": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-445": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-450": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-455": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-460": [
+   {
+    "family": "PA-Series",
+    "item": "PAN-PA-440, PAN-PA-445, PAN-PA-450, PAN-PA-455, PAN-PA-460",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-5400-DPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-5400-MPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-5400-NC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-5450-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-5450-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7000-100G-NPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7000-DPC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7000-LFC-A": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7000-LFC-A-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7050-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7050-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7050-SMC-B": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7050-SMC-B-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7080-AC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7080-DC-SYS": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7080-SMC-B": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PA-7080-SMC-B-SYS-UPG": [
+   {
+    "family": "PA-Series",
+    "item": "PA-7000 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PWR-2200W-AC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-PWR-2200W-DC": [
+   {
+    "family": "PA-Series",
+    "item": "PA-5450 Series",
+    "file": "hardware/by-family/PA-Series.json"
+   }
+  ],
+  "PAN-QSFP-40GBASE-LM4": [
+   {
+    "family": "Accessories",
+    "item": "PAN-QSFP-40GBASE-LM4",
+    "file": "hardware/by-family/Accessories.json"
+   }
+  ],
+  "VM-100": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-1000-HV": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-200": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-300": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-50": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-500": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "VM-700": [
+   {
+    "family": "VM-Series (fixed models)",
+    "item": "VM-Series Models",
+    "file": "hardware/by-family/VM-Series-fixed-models.json"
+   }
+  ],
+  "WF-500": [
+   {
+    "family": "WildFire",
+    "item": "WF-500",
+    "file": "hardware/by-family/WildFire.json"
+   }
+  ]
+ }
+}

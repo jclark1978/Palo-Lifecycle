@@ -1,0 +1,28 @@
+{
+ "product": "Evident.io",
+ "section": "Evident.io",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary",
+ "milestones": {
+  "release": "Release Date",
+  "end_of_support": "End-of-Support Date",
+  "end_of_life": "End-of-Life Date"
+ },
+ "notes": [],
+ "records": [
+  {
+   "section": "Evident.io",
+   "product": "Evident.io",
+   "version": null,
+   "qualifier": null,
+   "release": "2018-03-26",
+   "end_of_engineering": null,
+   "end_of_standard_support": null,
+   "end_of_extended_support": null,
+   "end_of_hotfixes": null,
+   "end_of_support": "2020-07-31",
+   "end_of_life": "2020-12-31",
+   "status_text": null,
+   "notes": []
+  }
+ ]
+}

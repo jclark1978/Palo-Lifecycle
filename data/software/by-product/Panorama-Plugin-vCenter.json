@@ -1,0 +1,57 @@
+{
+ "product": "Panorama Plugin: vCenter",
+ "section": "Panorama Plugins",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/end-of-life-summary",
+ "milestones": {
+  "release": "Release Date",
+  "end_of_life": "End-of-Life Date"
+ },
+ "notes": [],
+ "records": [
+  {
+   "section": "Panorama Plugins",
+   "product": "Panorama Plugin: vCenter",
+   "version": "2.1.0",
+   "qualifier": null,
+   "release": "2023-01-11",
+   "end_of_engineering": null,
+   "end_of_standard_support": null,
+   "end_of_extended_support": null,
+   "end_of_hotfixes": null,
+   "end_of_support": null,
+   "end_of_life": null,
+   "status_text": "Latest",
+   "notes": []
+  },
+  {
+   "section": "Panorama Plugins",
+   "product": "Panorama Plugin: vCenter",
+   "version": "2.0.0",
+   "qualifier": "support 10.1",
+   "release": "2022-08-01",
+   "end_of_engineering": null,
+   "end_of_standard_support": null,
+   "end_of_extended_support": null,
+   "end_of_hotfixes": null,
+   "end_of_support": null,
+   "end_of_life": "2025-08-31",
+   "status_text": null,
+   "notes": []
+  },
+  {
+   "section": "Panorama Plugins",
+   "product": "Panorama Plugin: vCenter",
+   "version": "1.0.0",
+   "qualifier": null,
+   "release": "2019-08-08",
+   "end_of_engineering": null,
+   "end_of_standard_support": null,
+   "end_of_extended_support": null,
+   "end_of_hotfixes": null,
+   "end_of_support": null,
+   "end_of_life": "2024-08-01",
+   "status_text": null,
+   "notes": []
+  }
+ ]
+}

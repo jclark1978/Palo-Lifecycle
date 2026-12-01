@@ -1,0 +1,38 @@
+{
+ "family": "Accessories",
+ "source": "https://www.paloaltonetworks.com/services/support/end-of-life-announcements/hardware-end-of-life-dates",
+ "records": [
+  {
+   "family": "Accessories",
+   "item": "PAN-2.5IN-HDD-2TB-PAIR",
+   "models": [],
+   "part_numbers": [
+    "PAN-2.5IN-HDD-2TB-PAIR"
+   ],
+   "end_of_sale": "2024-08-01",
+   "end_of_life": "2028-08-31",
+   "last_supported_os": "PAN-OS 11.2",
+   "lso_standard_support_end": "2027-05-02",
+   "lso_extended_support_end": "2028-08-31",
+   "replacement": "PAN-2.5IN-SSD-1.92TB-PAIR",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  },
+  {
+   "family": "Accessories",
+   "item": "PAN-QSFP-40GBASE-LM4",
+   "models": [],
+   "part_numbers": [
+    "PAN-QSFP-40GBASE-LM4"
+   ],
+   "end_of_sale": "2024-05-16",
+   "end_of_life": "2029-05-16",
+   "last_supported_os": null,
+   "lso_standard_support_end": null,
+   "lso_extended_support_end": null,
+   "replacement": "PAN-QSFP40G- BASE-LR4, PAN-QSFP40G- BASE-BIDI",
+   "notes": [],
+   "source_page": "Hardware End-of-Life Dates"
+  }
+ ]
+}
